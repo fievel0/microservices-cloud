@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: client-api
+
+  profiles:
+    active: cer
+
+intsolutions:
+  sesion: 6
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: env, health, info, circuitbreakers, circuitbreakerevents
+  endpoint:
+    health:
+      show-details: always
+    env:
+      show-values: always
+  health:
+    circuitbreakers:
+      enabled: true

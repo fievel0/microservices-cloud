@@ -1,0 +1,43 @@
+spring:
+  datasource:
+    url: "jdbc:postgresql://pg-272f05f4-projectint.l.aivencloud.com:11696/defaultdb?sslmode=require"
+    driver-class-name: org.postgresql.Driver
+    username: avnadmin
+    password: "PENDIENTE"
+
+  mongodb:
+    uri: "mongodb+srv://faibol2000_db_user:Accessadb1@cluster0.gneq1po.mongodb.net/?retryWrites=true&w=majority"
+    database: client-api-auditoria
+
+  data:
+    redis:
+      host: redis-16683.c56.east-us.azure.cloud.redislabs.com
+      port: 16683
+      username: default
+      password: NT9gcmxbPBLmBn8zcSTa1jNvUIRDZu5z
+
+  threads:
+    virtual:
+      enabled: true
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql:  true
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+server:
+  port: 8080
+
+fabian:
+  paucar: FPG
