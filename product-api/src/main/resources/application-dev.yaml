@@ -1,0 +1,38 @@
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:productdb
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  data:
+    redis:
+      host: redis-16683.c56.east-us.azure.cloud.redislabs.com
+      port: 16683
+      username: default
+      password: NT9gcmxbPBLmBn8zcSTa1jNvUIRDZu5z
+
+  cache:
+    type: redis
+
+  mongodb:
+    #uri: mongodb+srv://romeropajuelorenzo_db_user:RPCQUKkeEcrCajTP@cluster0.eefnkxi.mongodb.net/?appName=Cluster0
+    uri: mongodb+srv://faibol2000_db_user:Accessadb1@cluster0.gneq1po.mongodb.net/?retryWrites=true&w=majority
+
+    database: product-api-auditoria
+
+app:
+  logMongo: true
+
+
+

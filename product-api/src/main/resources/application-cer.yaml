@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://mysql-2f9cbb47-tecylabproject.e.aivencloud.com:11425/MyStoreDB?ssl-mode=REQUIRED
+    username: avnadmin
+    password: "PENDIENTE"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  data:
+    redis:
+      host: redis-16683.c56.east-us.azure.cloud.redislabs.com
+      port: 16683
+      username: default
+      password: NT9gcmxbPBLmBn8zcSTa1jNvUIRDZu5z
+
+  cache:
+    type: redis
+
+  mongodb:
+    uri: mongodb+srv://faibol2000_db_user:Accessadb1@cluster0.gneq1po.mongodb.net/?retryWrites=true&w=majority
+    database: ProductDB-Auditoria
+
